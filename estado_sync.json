@@ -1,7 +1,57 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 24,
+  "found": 38,
   "expectedAtLeast": 52,
-  "checkedAt": "2026-12-16T02:07:22.383Z",
+  "checkedAt": "2026-12-16T02:10:33.029Z",
+  "categories": [
+    {
+      "category": "Ver todos",
+      "accumulated": 24
+    },
+    {
+      "category": "BODY SPRAY",
+      "accumulated": 24
+    },
+    {
+      "category": "NICHO & DISEÑADOR",
+      "accumulated": 28
+    },
+    {
+      "category": "perfume",
+      "accumulated": 28
+    },
+    {
+      "category": "PERFUME",
+      "accumulated": 35
+    },
+    {
+      "category": "PERFUME X2",
+      "accumulated": 37
+    },
+    {
+      "category": "SET",
+      "accumulated": 38
+    },
+    {
+      "category": "SET 3",
+      "accumulated": 38
+    },
+    {
+      "category": "SET 4",
+      "accumulated": 38
+    },
+    {
+      "category": "SET X 4",
+      "accumulated": 38
+    },
+    {
+      "category": "SET X 5",
+      "accumulated": 38
+    },
+    {
+      "category": "Transporte",
+      "accumulated": 38
+    }
+  ],
   "message": "Extracción incompleta; catálogo anterior conservado."
 }
