@@ -15,6 +15,7 @@ await page.goto(URL,{waitUntil:'domcontentloaded',timeout:55000});await page.wai
 // solamente no garantiza recorrer las páginas de cada categoría.
 const categories=['Ver todos','BODY SPRAY','NICHO & DISEÑADOR','perfume','PERFUME','PERFUME X2','SET','SET 3','SET 4','SET X 4','SET X 5','Transporte'];
 const diagnostic=[];
+const navigation={};
 async function capture(){
  const rows=await page.evaluate(()=>{
    const rx=/\$\s*\d{1,3}(?:[.,]\d{3})+(?:[.,]\d{2})?/;
@@ -59,6 +60,13 @@ for(const category of categories){
      if(stable>=5)break;
    }
    await capture();
+   navigation[category] = await page.evaluate(()=>({
+      url:location.href,
+      buttons:[...document.querySelectorAll('button,[role="button"]')].map(x=>({text:(x.innerText||x.getAttribute('aria-label')||'').trim().slice(0,90),disabled:!!x.disabled})).filter(x=>x.text).slice(-35),
+      links:[...document.querySelectorAll('a[href]')].map(x=>({text:(x.innerText||'').trim().slice(0,45),href:x.getAttribute('href')})).filter(x=>/siguiente|next|^\d+$|más|more/i.test(x.text)).slice(-25),
+      pagination:[...document.querySelectorAll('[class*="pagination"],[class*="Pagination"],[aria-label*="pagination"]')].map(x=>x.innerText.slice(0,250)).slice(0,5),
+      scroll:{top:window.scrollY,height:document.documentElement.scrollHeight,viewport:innerHeight}
+   }));
    diagnostic.push({category,accumulated:found.size});
    console.log('Categoría '+category+': '+found.size+' acumulados');
  }catch(err){
@@ -68,7 +76,7 @@ for(const category of categories){
 }
 const list=[...found.values()].sort((a,b)=>a.name.localeCompare(b.name,'es'));
 const min=old.products.length>=EXPECTED?Math.ceil(old.products.length*.7):EXPECTED;
-if(list.length<min){fs.writeFileSync(STATUS,JSON.stringify({status:'ERROR_PARCIAL',found:list.length,expectedAtLeast:min,checkedAt:new Date().toISOString(),categories:diagnostic,message:'Extracción incompleta; catálogo anterior conservado.'},null,2));console.error('Extracción parcial: '+list.length);process.exitCode=2;}
+if(list.length<min){fs.writeFileSync(STATUS,JSON.stringify({status:'ERROR_PARCIAL',found:list.length,expectedAtLeast:min,checkedAt:new Date().toISOString(),categories:diagnostic,navigation,message:'Extracción incompleta; catálogo anterior conservado.'},null,2));console.error('Extracción parcial: '+list.length);process.exitCode=2;}
 else{
 const prior=fs.existsSync(PENDING)?JSON.parse(fs.readFileSync(PENDING,'utf8')):null;
 const ids=new Set(list.map(p=>p.id)),missing=old.products.filter(p=>!ids.has(p.id)),missingIds=missing.map(p=>p.id).sort();let products=list;
