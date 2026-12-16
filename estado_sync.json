@@ -1,6 +1,7 @@
 {
-  "status": "PENDIENTE",
-  "found": 12,
-  "expected": 52,
-  "message": "Solo 12 registros disponibles inicialmente; sincronización aún por validar."
+  "status": "ERROR_PARCIAL",
+  "found": 24,
+  "expectedAtLeast": 52,
+  "checkedAt": "2026-12-16T02:07:22.383Z",
+  "message": "Extracción incompleta; catálogo anterior conservado."
 }
