@@ -1,0 +1,6 @@
+{
+  "status": "PENDIENTE",
+  "found": 12,
+  "expected": 52,
+  "message": "Solo 12 registros disponibles inicialmente; sincronización aún por validar."
+}
