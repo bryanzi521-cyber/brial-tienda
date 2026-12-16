@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: '17 */3 * * *'
   workflow_dispatch:
+  push:
+    paths:
+      - 'sync.mjs'
+      - '.github/workflows/sincronizar.yml'
 permissions:
   contents: write
 jobs:
