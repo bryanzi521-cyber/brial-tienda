@@ -1,7 +1,8 @@
 {
-  "status": "OK",
+  "status": "ERROR_PARCIAL",
   "found": 53,
-  "checkedAt": "2026-12-16T10:06:33.511Z",
+  "expectedAtLeast": 55,
+  "checkedAt": "2026-12-16T13:15:42.667Z",
   "categories": [
     {
       "category": "Ver todos",
@@ -52,5 +53,1155 @@
       "accumulated": 53
     }
   ],
-  "message": "Revisión completada. Verificar resultados."
+  "navigation": {
+    "Ver todos": {
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe",
+      "buttons": [
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Gestionar cookies",
+          "disabled": false
+        }
+      ],
+      "links": [],
+      "pagination": [],
+      "scroll": {
+        "top": 0,
+        "height": 950,
+        "viewport": 950,
+        "containers": [
+          {
+            "tag": "DIV",
+            "classes": "page_content__9lFdo",
+            "top": 3719,
+            "height": 4588,
+            "client": 869
+          }
+        ]
+      }
+    },
+    "BODY SPRAY": {
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=962d72e9-959c-5572-aa50-449a559cbf94",
+      "buttons": [
+        {
+          "text": "Ver carrito",
+          "disabled": false
+        },
+        {
+          "text": "Ver todos",
+          "disabled": false
+        },
+        {
+          "text": "BODY SPRAY",
+          "disabled": false
+        },
+        {
+          "text": "NICHO & DISEÑADOR",
+          "disabled": false
+        },
+        {
+          "text": "perfume",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME X2",
+          "disabled": false
+        },
+        {
+          "text": "SET",
+          "disabled": false
+        },
+        {
+          "text": "SET 3",
+          "disabled": false
+        },
+        {
+          "text": "SET 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 5",
+          "disabled": false
+        },
+        {
+          "text": "Transporte",
+          "disabled": false
+        },
+        {
+          "text": "Ver en cuadrícula",
+          "disabled": false
+        },
+        {
+          "text": "Ver en lista",
+          "disabled": false
+        },
+        {
+          "text": "Gestionar cookies",
+          "disabled": false
+        }
+      ],
+      "links": [],
+      "pagination": [],
+      "scroll": {
+        "top": 0,
+        "height": 950,
+        "viewport": 950,
+        "containers": []
+      }
+    },
+    "NICHO & DISEÑADOR": {
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=e9d434f1-63e3-5ea6-9e96-56d7fe8e15ba",
+      "buttons": [
+        {
+          "text": "Ver carrito",
+          "disabled": false
+        },
+        {
+          "text": "Ver todos",
+          "disabled": false
+        },
+        {
+          "text": "BODY SPRAY",
+          "disabled": false
+        },
+        {
+          "text": "NICHO & DISEÑADOR",
+          "disabled": false
+        },
+        {
+          "text": "perfume",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME X2",
+          "disabled": false
+        },
+        {
+          "text": "SET",
+          "disabled": false
+        },
+        {
+          "text": "SET 3",
+          "disabled": false
+        },
+        {
+          "text": "SET 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 5",
+          "disabled": false
+        },
+        {
+          "text": "Transporte",
+          "disabled": false
+        },
+        {
+          "text": "Ver en cuadrícula",
+          "disabled": false
+        },
+        {
+          "text": "Ver en lista",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Gestionar cookies",
+          "disabled": false
+        }
+      ],
+      "links": [],
+      "pagination": [],
+      "scroll": {
+        "top": 0,
+        "height": 950,
+        "viewport": 950,
+        "containers": [
+          {
+            "tag": "DIV",
+            "classes": "page_content__9lFdo",
+            "top": 155,
+            "height": 1024,
+            "client": 869
+          }
+        ]
+      }
+    },
+    "perfume": {
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=efd418ea-0ac7-5c7a-8790-33c4a893e7fe",
+      "buttons": [
+        {
+          "text": "Ver carrito",
+          "disabled": false
+        },
+        {
+          "text": "Ver todos",
+          "disabled": false
+        },
+        {
+          "text": "BODY SPRAY",
+          "disabled": false
+        },
+        {
+          "text": "NICHO & DISEÑADOR",
+          "disabled": false
+        },
+        {
+          "text": "perfume",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME X2",
+          "disabled": false
+        },
+        {
+          "text": "SET",
+          "disabled": false
+        },
+        {
+          "text": "SET 3",
+          "disabled": false
+        },
+        {
+          "text": "SET 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 5",
+          "disabled": false
+        },
+        {
+          "text": "Transporte",
+          "disabled": false
+        },
+        {
+          "text": "Ver en cuadrícula",
+          "disabled": false
+        },
+        {
+          "text": "Ver en lista",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Gestionar cookies",
+          "disabled": false
+        }
+      ],
+      "links": [],
+      "pagination": [],
+      "scroll": {
+        "top": 0,
+        "height": 950,
+        "viewport": 950,
+        "containers": []
+      }
+    },
+    "PERFUME": {
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=52a586dc-096c-5539-96f0-9ed1abff3f12",
+      "buttons": [
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Gestionar cookies",
+          "disabled": false
+        }
+      ],
+      "links": [],
+      "pagination": [],
+      "scroll": {
+        "top": 0,
+        "height": 950,
+        "viewport": 950,
+        "containers": [
+          {
+            "tag": "DIV",
+            "classes": "page_content__9lFdo",
+            "top": 2587,
+            "height": 3456,
+            "client": 869
+          }
+        ]
+      }
+    },
+    "PERFUME X2": {
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=73586e7d-4800-5cee-971c-defde236946e",
+      "buttons": [
+        {
+          "text": "Ver carrito",
+          "disabled": false
+        },
+        {
+          "text": "Ver todos",
+          "disabled": false
+        },
+        {
+          "text": "BODY SPRAY",
+          "disabled": false
+        },
+        {
+          "text": "NICHO & DISEÑADOR",
+          "disabled": false
+        },
+        {
+          "text": "perfume",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME X2",
+          "disabled": false
+        },
+        {
+          "text": "SET",
+          "disabled": false
+        },
+        {
+          "text": "SET 3",
+          "disabled": false
+        },
+        {
+          "text": "SET 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 5",
+          "disabled": false
+        },
+        {
+          "text": "Transporte",
+          "disabled": false
+        },
+        {
+          "text": "Ver en cuadrícula",
+          "disabled": false
+        },
+        {
+          "text": "Ver en lista",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Gestionar cookies",
+          "disabled": false
+        }
+      ],
+      "links": [],
+      "pagination": [],
+      "scroll": {
+        "top": 0,
+        "height": 950,
+        "viewport": 950,
+        "containers": []
+      }
+    },
+    "SET": {
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=424bd515-b1b5-5bb3-9791-e046a87b381d",
+      "buttons": [
+        {
+          "text": "Ver carrito",
+          "disabled": false
+        },
+        {
+          "text": "Ver todos",
+          "disabled": false
+        },
+        {
+          "text": "BODY SPRAY",
+          "disabled": false
+        },
+        {
+          "text": "NICHO & DISEÑADOR",
+          "disabled": false
+        },
+        {
+          "text": "perfume",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME X2",
+          "disabled": false
+        },
+        {
+          "text": "SET",
+          "disabled": false
+        },
+        {
+          "text": "SET 3",
+          "disabled": false
+        },
+        {
+          "text": "SET 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 5",
+          "disabled": false
+        },
+        {
+          "text": "Transporte",
+          "disabled": false
+        },
+        {
+          "text": "Ver en cuadrícula",
+          "disabled": false
+        },
+        {
+          "text": "Ver en lista",
+          "disabled": false
+        },
+        {
+          "text": "Gestionar cookies",
+          "disabled": false
+        }
+      ],
+      "links": [],
+      "pagination": [],
+      "scroll": {
+        "top": 0,
+        "height": 950,
+        "viewport": 950,
+        "containers": []
+      }
+    },
+    "SET 3": {
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=2d1fb626-ac70-5ec0-9125-2d44ecd36b03",
+      "buttons": [
+        {
+          "text": "Ver carrito",
+          "disabled": false
+        },
+        {
+          "text": "Ver todos",
+          "disabled": false
+        },
+        {
+          "text": "BODY SPRAY",
+          "disabled": false
+        },
+        {
+          "text": "NICHO & DISEÑADOR",
+          "disabled": false
+        },
+        {
+          "text": "perfume",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME X2",
+          "disabled": false
+        },
+        {
+          "text": "SET",
+          "disabled": false
+        },
+        {
+          "text": "SET 3",
+          "disabled": false
+        },
+        {
+          "text": "SET 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 5",
+          "disabled": false
+        },
+        {
+          "text": "Transporte",
+          "disabled": false
+        },
+        {
+          "text": "Ver en cuadrícula",
+          "disabled": false
+        },
+        {
+          "text": "Ver en lista",
+          "disabled": false
+        },
+        {
+          "text": "Gestionar cookies",
+          "disabled": false
+        }
+      ],
+      "links": [],
+      "pagination": [],
+      "scroll": {
+        "top": 0,
+        "height": 950,
+        "viewport": 950,
+        "containers": []
+      }
+    },
+    "SET 4": {
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=be33789f-d31d-5dc9-b4d4-60c8f3836b6f",
+      "buttons": [
+        {
+          "text": "Ver carrito",
+          "disabled": false
+        },
+        {
+          "text": "Ver todos",
+          "disabled": false
+        },
+        {
+          "text": "BODY SPRAY",
+          "disabled": false
+        },
+        {
+          "text": "NICHO & DISEÑADOR",
+          "disabled": false
+        },
+        {
+          "text": "perfume",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME X2",
+          "disabled": false
+        },
+        {
+          "text": "SET",
+          "disabled": false
+        },
+        {
+          "text": "SET 3",
+          "disabled": false
+        },
+        {
+          "text": "SET 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 5",
+          "disabled": false
+        },
+        {
+          "text": "Transporte",
+          "disabled": false
+        },
+        {
+          "text": "Ver en cuadrícula",
+          "disabled": false
+        },
+        {
+          "text": "Ver en lista",
+          "disabled": false
+        },
+        {
+          "text": "Gestionar cookies",
+          "disabled": false
+        }
+      ],
+      "links": [],
+      "pagination": [],
+      "scroll": {
+        "top": 0,
+        "height": 950,
+        "viewport": 950,
+        "containers": []
+      }
+    },
+    "SET X 4": {
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=a2ebc154-b67a-5433-92db-907c876c200b",
+      "buttons": [
+        {
+          "text": "Ver carrito",
+          "disabled": false
+        },
+        {
+          "text": "Ver todos",
+          "disabled": false
+        },
+        {
+          "text": "BODY SPRAY",
+          "disabled": false
+        },
+        {
+          "text": "NICHO & DISEÑADOR",
+          "disabled": false
+        },
+        {
+          "text": "perfume",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME X2",
+          "disabled": false
+        },
+        {
+          "text": "SET",
+          "disabled": false
+        },
+        {
+          "text": "SET 3",
+          "disabled": false
+        },
+        {
+          "text": "SET 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 5",
+          "disabled": false
+        },
+        {
+          "text": "Transporte",
+          "disabled": false
+        },
+        {
+          "text": "Ver en cuadrícula",
+          "disabled": false
+        },
+        {
+          "text": "Ver en lista",
+          "disabled": false
+        },
+        {
+          "text": "Gestionar cookies",
+          "disabled": false
+        }
+      ],
+      "links": [],
+      "pagination": [],
+      "scroll": {
+        "top": 0,
+        "height": 950,
+        "viewport": 950,
+        "containers": []
+      }
+    },
+    "SET X 5": {
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=0e16e095-d790-5342-a39a-0b71221b264b",
+      "buttons": [
+        {
+          "text": "Ver carrito",
+          "disabled": false
+        },
+        {
+          "text": "Ver todos",
+          "disabled": false
+        },
+        {
+          "text": "BODY SPRAY",
+          "disabled": false
+        },
+        {
+          "text": "NICHO & DISEÑADOR",
+          "disabled": false
+        },
+        {
+          "text": "perfume",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME X2",
+          "disabled": false
+        },
+        {
+          "text": "SET",
+          "disabled": false
+        },
+        {
+          "text": "SET 3",
+          "disabled": false
+        },
+        {
+          "text": "SET 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 5",
+          "disabled": false
+        },
+        {
+          "text": "Transporte",
+          "disabled": false
+        },
+        {
+          "text": "Ver en cuadrícula",
+          "disabled": false
+        },
+        {
+          "text": "Ver en lista",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Gestionar cookies",
+          "disabled": false
+        }
+      ],
+      "links": [],
+      "pagination": [],
+      "scroll": {
+        "top": 0,
+        "height": 950,
+        "viewport": 950,
+        "containers": []
+      }
+    },
+    "Transporte": {
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=d6b4c8ef-002b-5024-9961-bc126c407296",
+      "buttons": [
+        {
+          "text": "Ver carrito",
+          "disabled": false
+        },
+        {
+          "text": "Ver todos",
+          "disabled": false
+        },
+        {
+          "text": "BODY SPRAY",
+          "disabled": false
+        },
+        {
+          "text": "NICHO & DISEÑADOR",
+          "disabled": false
+        },
+        {
+          "text": "perfume",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME X2",
+          "disabled": false
+        },
+        {
+          "text": "SET",
+          "disabled": false
+        },
+        {
+          "text": "SET 3",
+          "disabled": false
+        },
+        {
+          "text": "SET 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 5",
+          "disabled": false
+        },
+        {
+          "text": "Transporte",
+          "disabled": false
+        },
+        {
+          "text": "Ver en cuadrícula",
+          "disabled": false
+        },
+        {
+          "text": "Ver en lista",
+          "disabled": false
+        },
+        {
+          "text": "Gestionar cookies",
+          "disabled": false
+        }
+      ],
+      "links": [],
+      "pagination": [],
+      "scroll": {
+        "top": 0,
+        "height": 950,
+        "viewport": 950,
+        "containers": []
+      }
+    }
+  },
+  "message": "Extracción incompleta; catálogo anterior conservado."
 }
