@@ -385,6 +385,14 @@
       "source": "https://catalogo.treinta.co/SolomayoristaArabe"
     },
     {
+      "id": "094778dd5cfca35b",
+      "name": "RASASI HAWAS ICE MEN 3.4 OZ EDP SP",
+      "cost": 161000,
+      "price": 270000,
+      "image": "https://imgproxy-v4.treinta.co/sig/size:256:::/quality:75/plain/https%3A%2F%2Fcdn.treinta.co%2Fai-images%2Fa4353919-684e-5ceb-ab46-d7d8e282d228_e09b5d085e77ab240f8d3b163c6ac83fa400d6dce6375830a6ef3a93c15a7006.jpeg",
+      "source": "https://catalogo.treinta.co/SolomayoristaArabe"
+    },
+    {
       "id": "614f40a11ee17ead",
       "name": "Rasasi Hawas London Men",
       "cost": 156000,
@@ -442,6 +450,6 @@
     }
   ],
   "source": "https://catalogo.treinta.co/SolomayoristaArabe",
-  "updatedAt": "2026-12-16T02:20:19.100Z",
+  "updatedAt": "2026-12-16T03:58:37.307Z",
   "complete": true
 }
