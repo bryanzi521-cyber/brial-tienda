@@ -84,7 +84,7 @@ for(const category of categories){
  }
 }
 const list=[...found.values()].sort((a,b)=>a.name.localeCompare(b.name,'es'));
-const min=old.products.length>=EXPECTED?Math.ceil(old.products.length*.7):EXPECTED;
+const min=old.complete && old.products.length>=EXPECTED ? Math.max(12,Math.ceil(old.products.length*.75)) : EXPECTED;
 if(list.length<min){fs.writeFileSync(STATUS,JSON.stringify({status:'ERROR_PARCIAL',found:list.length,expectedAtLeast:min,checkedAt:new Date().toISOString(),categories:diagnostic,navigation,message:'Extracción incompleta; catálogo anterior conservado.'},null,2));console.error('Extracción parcial: '+list.length);process.exitCode=2;}
 else{
 const prior=fs.existsSync(PENDING)?JSON.parse(fs.readFileSync(PENDING,'utf8')):null;
