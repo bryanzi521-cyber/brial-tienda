@@ -1,7 +1,7 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
-const URL='https://catalogo.treinta.co/SolomayoristaArabe',OUT='productos.json',STATUS='estado_sync.json',PENDING='revision_pendiente.json',EXPECTED=52;
+const URL='https://catalogo.treinta.co/SolomayoristaArabe',OUT='productos.json',STATUS='estado_sync.json',PENDING='revision_pendiente.json',EXPECTED=55;
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const id=s=>crypto.createHash('sha256').update(norm(s)).digest('hex').slice(0,16);
 const money=s=>{const m=String(s).match(/\$\s*([\d.,]+)/);return m?Number(m[1].replace(/\D/g,'')):0};
@@ -54,8 +54,17 @@ for(const category of categories){
      await capture();
      const more=page.getByRole('button',{name:/ver más|mostrar más|cargar más|load more|siguiente/i});
      if(await more.count())try{await more.last().click({timeout:1200});await page.waitForTimeout(600)}catch{}
-     await page.evaluate(()=>window.scrollBy(0,Math.max(window.innerHeight*0.8,450)));
-     await page.waitForTimeout(350);
+     await page.evaluate(()=>{
+       // Desplazar contenedores internos, no solo la ventana.
+       const elements=[...document.querySelectorAll('body *')].filter(el=>{
+         const cs=getComputedStyle(el);
+         return el.scrollHeight>el.clientHeight+60 &&
+           el.clientHeight>90 && /(auto|scroll)/.test(cs.overflowY);
+       }).sort((a,b)=>b.scrollHeight-a.scrollHeight).slice(0,12);
+       for(const el of elements)el.scrollTop=Math.min(el.scrollHeight,el.scrollTop+Math.max(el.clientHeight*.85,450));
+       window.scrollBy(0,Math.max(window.innerHeight*.85,450));
+     });
+     await page.waitForTimeout(550);
      stable=found.size===previous?stable+1:0;previous=found.size;
      if(stable>=5)break;
    }
@@ -65,7 +74,7 @@ for(const category of categories){
       buttons:[...document.querySelectorAll('button,[role="button"]')].map(x=>({text:(x.innerText||x.getAttribute('aria-label')||'').trim().slice(0,90),disabled:!!x.disabled})).filter(x=>x.text).slice(-35),
       links:[...document.querySelectorAll('a[href]')].map(x=>({text:(x.innerText||'').trim().slice(0,45),href:x.getAttribute('href')})).filter(x=>/siguiente|next|^\d+$|más|more/i.test(x.text)).slice(-25),
       pagination:[...document.querySelectorAll('[class*="pagination"],[class*="Pagination"],[aria-label*="pagination"]')].map(x=>x.innerText.slice(0,250)).slice(0,5),
-      scroll:{top:window.scrollY,height:document.documentElement.scrollHeight,viewport:innerHeight}
+      scroll:{top:window.scrollY,height:document.documentElement.scrollHeight,viewport:innerHeight,containers:[...document.querySelectorAll('body *')].filter(el=>el.scrollHeight>el.clientHeight+60&&el.clientHeight>90&&/(auto|scroll)/.test(getComputedStyle(el).overflowY)).slice(0,7).map(el=>({tag:el.tagName,classes:String(el.className).slice(0,100),top:el.scrollTop,height:el.scrollHeight,client:el.clientHeight}))}
    }));
    diagnostic.push({category,accumulated:found.size});
    console.log('Categoría '+category+': '+found.size+' acumulados');
