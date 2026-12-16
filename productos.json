@@ -1,14 +1,6 @@
 {
   "products": [
     {
-      "id": "79e9c2969610f951",
-      "name": "\"SET EMPER LAHAB BY STALLION 53 UNISEX (4 PC) \"",
-      "cost": 115000,
-      "price": 190000,
-      "image": "https://imgproxy-v4.treinta.co/sig/size:256:::/quality:75/plain/https%3A%2F%2Fcdn.treinta.co%2Fai-images%2Fa4353919-684e-5ceb-ab46-d7d8e282d228_38e6523647576ae40a0436ddb61e2d293ecdc2490ac789073d10f442efdca48f.jpeg",
-      "source": "https://catalogo.treinta.co/SolomayoristaArabe"
-    },
-    {
       "id": "04c6a620479d0ba8",
       "name": "AFNAN ZIMAYA RABAB BLUE UNISEX",
       "cost": 95000,
@@ -385,14 +377,6 @@
       "source": "https://catalogo.treinta.co/SolomayoristaArabe"
     },
     {
-      "id": "094778dd5cfca35b",
-      "name": "RASASI HAWAS ICE MEN 3.4 OZ EDP SP",
-      "cost": 161000,
-      "price": 270000,
-      "image": "https://imgproxy-v4.treinta.co/sig/size:256:::/quality:75/plain/https%3A%2F%2Fcdn.treinta.co%2Fai-images%2Fa4353919-684e-5ceb-ab46-d7d8e282d228_e09b5d085e77ab240f8d3b163c6ac83fa400d6dce6375830a6ef3a93c15a7006.jpeg",
-      "source": "https://catalogo.treinta.co/SolomayoristaArabe"
-    },
-    {
       "id": "614f40a11ee17ead",
       "name": "Rasasi Hawas London Men",
       "cost": 156000,
@@ -414,14 +398,6 @@
       "cost": 127000,
       "price": 210000,
       "image": "https://imgproxy-v4.treinta.co/sig/size:256:::/quality:75/plain/https%3A%2F%2Fcdn.treinta.co%2Fai-images%2Fa4353919-684e-5ceb-ab46-d7d8e282d228_88448119eef2c4ccdebc0e8e505d66ba0d2b0ae284f43f5d086052de28c1ab7e.jpeg",
-      "source": "https://catalogo.treinta.co/SolomayoristaArabe"
-    },
-    {
-      "id": "dfe593ae0e6ff51e",
-      "name": "SET EMPER MORNING LIVE BY STALLION 53 UNISEX(4 PC)",
-      "cost": 130000,
-      "price": 220000,
-      "image": "https://imgproxy-v4.treinta.co/sig/size:256:::/quality:75/plain/https%3A%2F%2Fcdn.treinta.co%2Fai-images%2Fa4353919-684e-5ceb-ab46-d7d8e282d228_d9f58329e1a16a25b6c0b1865c57fa682d4169bffe4cae7982d34e6ba95f57f5.jpeg",
       "source": "https://catalogo.treinta.co/SolomayoristaArabe"
     },
     {
@@ -447,9 +423,33 @@
       "price": 240000,
       "image": "https://imgproxy-v4.treinta.co/sig/size:256:::/quality:75/plain/https%3A%2F%2Fcdn.treinta.co%2Fai-images%2Fa4353919-684e-5ceb-ab46-d7d8e282d228_ec507810a5a5b1ca6fb5dbc544269b5878edac576e69c0256a099c669ebd6904.jpeg",
       "source": "https://catalogo.treinta.co/SolomayoristaArabe"
+    },
+    {
+      "id": "79e9c2969610f951",
+      "name": "\"SET EMPER LAHAB BY STALLION 53 UNISEX (4 PC) \"",
+      "cost": 115000,
+      "price": 190000,
+      "image": "https://imgproxy-v4.treinta.co/sig/size:256:::/quality:75/plain/https%3A%2F%2Fcdn.treinta.co%2Fai-images%2Fa4353919-684e-5ceb-ab46-d7d8e282d228_38e6523647576ae40a0436ddb61e2d293ecdc2490ac789073d10f442efdca48f.jpeg",
+      "source": "https://catalogo.treinta.co/SolomayoristaArabe"
+    },
+    {
+      "id": "094778dd5cfca35b",
+      "name": "RASASI HAWAS ICE MEN 3.4 OZ EDP SP",
+      "cost": 161000,
+      "price": 270000,
+      "image": "https://imgproxy-v4.treinta.co/sig/size:256:::/quality:75/plain/https%3A%2F%2Fcdn.treinta.co%2Fai-images%2Fa4353919-684e-5ceb-ab46-d7d8e282d228_e09b5d085e77ab240f8d3b163c6ac83fa400d6dce6375830a6ef3a93c15a7006.jpeg",
+      "source": "https://catalogo.treinta.co/SolomayoristaArabe"
+    },
+    {
+      "id": "dfe593ae0e6ff51e",
+      "name": "SET EMPER MORNING LIVE BY STALLION 53 UNISEX(4 PC)",
+      "cost": 130000,
+      "price": 220000,
+      "image": "https://imgproxy-v4.treinta.co/sig/size:256:::/quality:75/plain/https%3A%2F%2Fcdn.treinta.co%2Fai-images%2Fa4353919-684e-5ceb-ab46-d7d8e282d228_d9f58329e1a16a25b6c0b1865c57fa682d4169bffe4cae7982d34e6ba95f57f5.jpeg",
+      "source": "https://catalogo.treinta.co/SolomayoristaArabe"
     }
   ],
   "source": "https://catalogo.treinta.co/SolomayoristaArabe",
-  "updatedAt": "2026-12-16T03:58:37.307Z",
+  "updatedAt": "2026-12-16T07:18:50.703Z",
   "complete": true
 }

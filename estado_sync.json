@@ -1,55 +1,55 @@
 {
   "status": "OK",
-  "found": 56,
-  "checkedAt": "2026-12-16T03:58:37.307Z",
+  "found": 53,
+  "checkedAt": "2026-12-16T07:18:50.703Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 56
+      "accumulated": 53
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 56
+      "accumulated": 53
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 56
+      "accumulated": 53
     },
     {
       "category": "perfume",
-      "accumulated": 56
+      "accumulated": 53
     },
     {
       "category": "PERFUME",
-      "accumulated": 56
+      "accumulated": 53
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 56
+      "accumulated": 53
     },
     {
       "category": "SET",
-      "accumulated": 56
+      "accumulated": 53
     },
     {
       "category": "SET 3",
-      "accumulated": 56
+      "accumulated": 53
     },
     {
       "category": "SET 4",
-      "accumulated": 56
+      "accumulated": 53
     },
     {
       "category": "SET X 4",
-      "accumulated": 56
+      "accumulated": 53
     },
     {
       "category": "SET X 5",
-      "accumulated": 56
+      "accumulated": 53
     },
     {
       "category": "Transporte",
-      "accumulated": 56
+      "accumulated": 53
     }
   ],
   "message": "Revisión completada. Verificar resultados."
