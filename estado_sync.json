@@ -1,56 +1,56 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 51,
+  "found": 50,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-17T13:14:13.320Z",
+  "checkedAt": "2026-12-17T15:54:58.433Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 51
+      "accumulated": 50
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 51
+      "accumulated": 50
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 51
+      "accumulated": 50
     },
     {
       "category": "perfume",
-      "accumulated": 51
+      "accumulated": 50
     },
     {
       "category": "PERFUME",
-      "accumulated": 51
+      "accumulated": 50
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 51
+      "accumulated": 50
     },
     {
       "category": "SET",
-      "accumulated": 51
+      "accumulated": 50
     },
     {
       "category": "SET 3",
-      "accumulated": 51
+      "accumulated": 50
     },
     {
       "category": "SET 4",
-      "accumulated": 51
+      "accumulated": 50
     },
     {
       "category": "SET X 4",
-      "accumulated": 51
+      "accumulated": 50
     },
     {
       "category": "SET X 5",
-      "accumulated": 51
+      "accumulated": 50
     },
     {
       "category": "Transporte",
-      "accumulated": 51
+      "accumulated": 50
     }
   ],
   "navigation": {
@@ -208,8 +208,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 3747,
-            "height": 4616,
+            "top": 3351,
+            "height": 4220,
             "client": 869
           }
         ]
