@@ -1,56 +1,56 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 48,
+  "found": 47,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-17T19:01:15.436Z",
+  "checkedAt": "2026-12-17T21:52:58.457Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 48
+      "accumulated": 47
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 48
+      "accumulated": 47
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 48
+      "accumulated": 47
     },
     {
       "category": "perfume",
-      "accumulated": 48
+      "accumulated": 47
     },
     {
       "category": "PERFUME",
-      "accumulated": 48
+      "accumulated": 47
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 48
+      "accumulated": 47
     },
     {
       "category": "SET",
-      "accumulated": 48
+      "accumulated": 47
     },
     {
       "category": "SET 3",
-      "accumulated": 48
+      "accumulated": 47
     },
     {
       "category": "SET 4",
-      "accumulated": 48
+      "accumulated": 47
     },
     {
       "category": "SET X 4",
-      "accumulated": 48
+      "accumulated": 47
     },
     {
       "category": "SET X 5",
-      "accumulated": 48
+      "accumulated": 47
     },
     {
       "category": "Transporte",
-      "accumulated": 48
+      "accumulated": 47
     }
   ],
   "navigation": {
@@ -494,7 +494,7 @@
       "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=52a586dc-096c-5539-96f0-9ed1abff3f12",
       "buttons": [
         {
-          "text": "Agregar al carrito",
+          "text": "Ver en lista",
           "disabled": false
         },
         {
