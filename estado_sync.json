@@ -1,56 +1,56 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 47,
+  "found": 46,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-18T21:50:20.823Z",
+  "checkedAt": "2026-12-19T01:17:18.001Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 47
+      "accumulated": 45
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 47
+      "accumulated": 45
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 47
+      "accumulated": 46
     },
     {
       "category": "perfume",
-      "accumulated": 47
+      "accumulated": 46
     },
     {
       "category": "PERFUME",
-      "accumulated": 47
+      "accumulated": 46
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 47
+      "accumulated": 46
     },
     {
       "category": "SET",
-      "accumulated": 47
+      "accumulated": 46
     },
     {
       "category": "SET 3",
-      "accumulated": 47
+      "accumulated": 46
     },
     {
       "category": "SET 4",
-      "accumulated": 47
+      "accumulated": 46
     },
     {
       "category": "SET X 4",
-      "accumulated": 47
+      "accumulated": 46
     },
     {
       "category": "SET X 5",
-      "accumulated": 47
+      "accumulated": 46
     },
     {
       "category": "Transporte",
-      "accumulated": 47
+      "accumulated": 46
     }
   ],
   "navigation": {
@@ -208,8 +208,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 3323,
-            "height": 4192,
+            "top": 2983,
+            "height": 3852,
             "client": 869
           }
         ]
@@ -384,10 +384,6 @@
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
           "text": "Gestionar cookies",
           "disabled": false
         }
@@ -494,11 +490,11 @@
       "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=52a586dc-096c-5539-96f0-9ed1abff3f12",
       "buttons": [
         {
-          "text": "Ver en lista",
+          "text": "Ver en cuadrícula",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "Ver en lista",
           "disabled": false
         },
         {
@@ -644,8 +640,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 2191,
-            "height": 3060,
+            "top": 2163,
+            "height": 3032,
             "client": 869
           }
         ]
