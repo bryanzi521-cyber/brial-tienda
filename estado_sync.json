@@ -1,56 +1,56 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 41,
+  "found": 39,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-21T16:00:57.642Z",
+  "checkedAt": "2026-12-21T19:04:57.728Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 40
+      "accumulated": 39
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 40
+      "accumulated": 39
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 41
+      "accumulated": 39
     },
     {
       "category": "perfume",
-      "accumulated": 41
+      "accumulated": 39
     },
     {
       "category": "PERFUME",
-      "accumulated": 41
+      "accumulated": 39
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 41
+      "accumulated": 39
     },
     {
       "category": "SET",
-      "accumulated": 41
+      "accumulated": 39
     },
     {
       "category": "SET 3",
-      "accumulated": 41
+      "accumulated": 39
     },
     {
       "category": "SET 4",
-      "accumulated": 41
+      "accumulated": 39
     },
     {
       "category": "SET X 4",
-      "accumulated": 41
+      "accumulated": 39
     },
     {
       "category": "SET X 5",
-      "accumulated": 41
+      "accumulated": 39
     },
     {
       "category": "Transporte",
-      "accumulated": 41
+      "accumulated": 39
     }
   ],
   "navigation": {
@@ -208,8 +208,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 2587,
-            "height": 3456,
+            "top": 2559,
+            "height": 3428,
             "client": 869
           }
         ]
@@ -490,6 +490,10 @@
       "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=52a586dc-096c-5539-96f0-9ed1abff3f12",
       "buttons": [
         {
+          "text": "SET 3",
+          "disabled": false
+        },
+        {
           "text": "SET 4",
           "disabled": false
         },
@@ -511,10 +515,6 @@
         },
         {
           "text": "Ver en lista",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
           "disabled": false
         },
         {
