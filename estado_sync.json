@@ -1,56 +1,56 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 43,
+  "found": 41,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-21T13:22:13.134Z",
+  "checkedAt": "2026-12-21T16:00:57.642Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 43
+      "accumulated": 40
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 43
+      "accumulated": 40
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 43
+      "accumulated": 41
     },
     {
       "category": "perfume",
-      "accumulated": 43
+      "accumulated": 41
     },
     {
       "category": "PERFUME",
-      "accumulated": 43
+      "accumulated": 41
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 43
+      "accumulated": 41
     },
     {
       "category": "SET",
-      "accumulated": 43
+      "accumulated": 41
     },
     {
       "category": "SET 3",
-      "accumulated": 43
+      "accumulated": 41
     },
     {
       "category": "SET 4",
-      "accumulated": 43
+      "accumulated": 41
     },
     {
       "category": "SET X 4",
-      "accumulated": 43
+      "accumulated": 41
     },
     {
       "category": "SET X 5",
-      "accumulated": 43
+      "accumulated": 41
     },
     {
       "category": "Transporte",
-      "accumulated": 43
+      "accumulated": 41
     }
   ],
   "navigation": {
@@ -208,8 +208,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 2927,
-            "height": 3796,
+            "top": 2587,
+            "height": 3456,
             "client": 869
           }
         ]
@@ -490,6 +490,14 @@
       "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=52a586dc-096c-5539-96f0-9ed1abff3f12",
       "buttons": [
         {
+          "text": "SET 4",
+          "disabled": false
+        },
+        {
+          "text": "SET X 4",
+          "disabled": false
+        },
+        {
           "text": "SET X 5",
           "disabled": false
         },
@@ -503,14 +511,6 @@
         },
         {
           "text": "Ver en lista",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
           "disabled": false
         },
         {
@@ -708,10 +708,6 @@
         },
         {
           "text": "Ver en lista",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
           "disabled": false
         },
         {
