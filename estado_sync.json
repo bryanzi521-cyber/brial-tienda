@@ -1,56 +1,56 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 39,
+  "found": 27,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-21T19:04:57.728Z",
+  "checkedAt": "2026-12-21T21:54:39.558Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 39
+      "accumulated": 0
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 39
+      "accumulated": 0
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 39
+      "accumulated": 4
     },
     {
       "category": "perfume",
-      "accumulated": 39
+      "accumulated": 5
     },
     {
       "category": "PERFUME",
-      "accumulated": 39
+      "accumulated": 26
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 39
+      "accumulated": 26
     },
     {
       "category": "SET",
-      "accumulated": 39
+      "accumulated": 26
     },
     {
       "category": "SET 3",
-      "accumulated": 39
+      "accumulated": 26
     },
     {
       "category": "SET 4",
-      "accumulated": 39
+      "accumulated": 26
     },
     {
       "category": "SET X 4",
-      "accumulated": 39
+      "accumulated": 26
     },
     {
       "category": "SET X 5",
-      "accumulated": 39
+      "accumulated": 27
     },
     {
       "category": "Transporte",
-      "accumulated": 39
+      "accumulated": 27
     }
   ],
   "navigation": {
@@ -58,139 +58,63 @@
       "url": "https://catalogo.treinta.co/SolomayoristaArabe",
       "buttons": [
         {
-          "text": "Agregar al carrito",
+          "text": "Ver carrito",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "Ver todos",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "BODY SPRAY",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "NICHO & DISEÑADOR",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "perfume",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "PERFUME",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "PERFUME X2",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "SET",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "SET 3",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "SET 4",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "SET X 4",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "SET X 5",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "Transporte",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
+          "text": "Ver en cuadrícula",
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
+          "text": "Ver en lista",
           "disabled": false
         },
         {
@@ -208,8 +132,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 2559,
-            "height": 3428,
+            "top": 475,
+            "height": 1344,
             "client": 869
           }
         ]
@@ -372,18 +296,6 @@
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
           "text": "Gestionar cookies",
           "disabled": false
         }
@@ -394,15 +306,7 @@
         "top": 0,
         "height": 950,
         "viewport": 950,
-        "containers": [
-          {
-            "tag": "DIV",
-            "classes": "page_content__9lFdo",
-            "top": 155,
-            "height": 1024,
-            "client": 869
-          }
-        ]
+        "containers": []
       }
     },
     "perfume": {
@@ -490,6 +394,30 @@
       "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=52a586dc-096c-5539-96f0-9ed1abff3f12",
       "buttons": [
         {
+          "text": "BODY SPRAY",
+          "disabled": false
+        },
+        {
+          "text": "NICHO & DISEÑADOR",
+          "disabled": false
+        },
+        {
+          "text": "perfume",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME",
+          "disabled": false
+        },
+        {
+          "text": "PERFUME X2",
+          "disabled": false
+        },
+        {
+          "text": "SET",
+          "disabled": false
+        },
+        {
           "text": "SET 3",
           "disabled": false
         },
@@ -515,30 +443,6 @@
         },
         {
           "text": "Ver en lista",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
           "disabled": false
         },
         {
@@ -640,8 +544,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 1795,
-            "height": 2664,
+            "top": 1371,
+            "height": 2240,
             "client": 869
           }
         ]
@@ -708,10 +612,6 @@
         },
         {
           "text": "Ver en lista",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
           "disabled": false
         },
         {
