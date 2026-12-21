@@ -1,56 +1,56 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 44,
+  "found": 43,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-21T01:45:51.142Z",
+  "checkedAt": "2026-12-21T04:10:40.999Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 44
+      "accumulated": 43
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 44
+      "accumulated": 43
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 44
+      "accumulated": 43
     },
     {
       "category": "perfume",
-      "accumulated": 44
+      "accumulated": 43
     },
     {
       "category": "PERFUME",
-      "accumulated": 44
+      "accumulated": 43
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 44
+      "accumulated": 43
     },
     {
       "category": "SET",
-      "accumulated": 44
+      "accumulated": 43
     },
     {
       "category": "SET 3",
-      "accumulated": 44
+      "accumulated": 43
     },
     {
       "category": "SET 4",
-      "accumulated": 44
+      "accumulated": 43
     },
     {
       "category": "SET X 4",
-      "accumulated": 44
+      "accumulated": 43
     },
     {
       "category": "SET X 5",
-      "accumulated": 44
+      "accumulated": 43
     },
     {
       "category": "Transporte",
-      "accumulated": 44
+      "accumulated": 43
     }
   ],
   "navigation": {
@@ -490,6 +490,10 @@
       "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=52a586dc-096c-5539-96f0-9ed1abff3f12",
       "buttons": [
         {
+          "text": "SET X 5",
+          "disabled": false
+        },
+        {
           "text": "Transporte",
           "disabled": false
         },
@@ -499,10 +503,6 @@
         },
         {
           "text": "Ver en lista",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
           "disabled": false
         },
         {
@@ -640,8 +640,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 2163,
-            "height": 3032,
+            "top": 1795,
+            "height": 2664,
             "client": 869
           }
         ]
