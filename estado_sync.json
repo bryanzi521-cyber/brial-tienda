@@ -1,102 +1,62 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 27,
+  "found": 29,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-21T21:54:39.558Z",
+  "checkedAt": "2026-12-22T01:24:06.567Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 0
+      "accumulated": 29
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 0
+      "accumulated": 29
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 4
+      "accumulated": 29
     },
     {
       "category": "perfume",
-      "accumulated": 5
+      "accumulated": 29
     },
     {
       "category": "PERFUME",
-      "accumulated": 26
+      "accumulated": 29
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 26
+      "accumulated": 29
     },
     {
       "category": "SET",
-      "accumulated": 26
+      "accumulated": 29
     },
     {
       "category": "SET 3",
-      "accumulated": 26
+      "accumulated": 29
     },
     {
       "category": "SET 4",
-      "accumulated": 26
+      "accumulated": 29
     },
     {
       "category": "SET X 4",
-      "accumulated": 26
+      "accumulated": 29
     },
     {
       "category": "SET X 5",
-      "accumulated": 27
+      "accumulated": 29
     },
     {
       "category": "Transporte",
-      "accumulated": 27
+      "accumulated": 29
     }
   ],
   "navigation": {
     "Ver todos": {
       "url": "https://catalogo.treinta.co/SolomayoristaArabe",
       "buttons": [
-        {
-          "text": "Ver carrito",
-          "disabled": false
-        },
-        {
-          "text": "Ver todos",
-          "disabled": false
-        },
-        {
-          "text": "BODY SPRAY",
-          "disabled": false
-        },
-        {
-          "text": "NICHO & DISEÑADOR",
-          "disabled": false
-        },
-        {
-          "text": "perfume",
-          "disabled": false
-        },
-        {
-          "text": "PERFUME",
-          "disabled": false
-        },
-        {
-          "text": "PERFUME X2",
-          "disabled": false
-        },
-        {
-          "text": "SET",
-          "disabled": false
-        },
-        {
-          "text": "SET 3",
-          "disabled": false
-        },
-        {
-          "text": "SET 4",
-          "disabled": false
-        },
         {
           "text": "SET X 4",
           "disabled": false
@@ -118,6 +78,122 @@
           "disabled": false
         },
         {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
           "text": "Gestionar cookies",
           "disabled": false
         }
@@ -132,8 +208,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 475,
-            "height": 1344,
+            "top": 1795,
+            "height": 2664,
             "client": 869
           }
         ]
