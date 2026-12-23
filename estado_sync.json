@@ -1,16 +1,16 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 28,
+  "found": 29,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-23T16:01:13.962Z",
+  "checkedAt": "2026-12-23T19:09:47.849Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 27
+      "accumulated": 28
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 27
+      "accumulated": 28
     },
     {
       "category": "NICHO & DISEÑADOR",
@@ -22,45 +22,41 @@
     },
     {
       "category": "PERFUME",
-      "accumulated": 28
+      "accumulated": 29
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 28
+      "accumulated": 29
     },
     {
       "category": "SET",
-      "accumulated": 28
+      "accumulated": 29
     },
     {
       "category": "SET 3",
-      "accumulated": 28
+      "accumulated": 29
     },
     {
       "category": "SET 4",
-      "accumulated": 28
+      "accumulated": 29
     },
     {
       "category": "SET X 4",
-      "accumulated": 28
+      "accumulated": 29
     },
     {
       "category": "SET X 5",
-      "accumulated": 28
+      "accumulated": 29
     },
     {
       "category": "Transporte",
-      "accumulated": 28
+      "accumulated": 29
     }
   ],
   "navigation": {
     "Ver todos": {
       "url": "https://catalogo.treinta.co/SolomayoristaArabe",
       "buttons": [
-        {
-          "text": "SET 3",
-          "disabled": false
-        },
         {
           "text": "SET 4",
           "disabled": false
@@ -194,6 +190,10 @@
           "disabled": false
         },
         {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
           "text": "Gestionar cookies",
           "disabled": false
         }
@@ -208,8 +208,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 1739,
-            "height": 2608,
+            "top": 1767,
+            "height": 2636,
             "client": 869
           }
         ]
@@ -470,10 +470,6 @@
       "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=52a586dc-096c-5539-96f0-9ed1abff3f12",
       "buttons": [
         {
-          "text": "Ver carrito",
-          "disabled": false
-        },
-        {
           "text": "Ver todos",
           "disabled": false
         },
@@ -527,6 +523,10 @@
         },
         {
           "text": "Ver en lista",
+          "disabled": false
+        },
+        {
+          "text": "Agregar al carrito",
           "disabled": false
         },
         {
