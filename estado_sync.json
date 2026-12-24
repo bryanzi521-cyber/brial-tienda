@@ -1,62 +1,66 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 25,
+  "found": 24,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-24T13:17:58.990Z",
+  "checkedAt": "2026-12-24T16:00:44.588Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 25
+      "accumulated": 24
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 25
+      "accumulated": 24
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 25
+      "accumulated": 24
     },
     {
       "category": "perfume",
-      "accumulated": 25
+      "accumulated": 24
     },
     {
       "category": "PERFUME",
-      "accumulated": 25
+      "accumulated": 24
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 25
+      "accumulated": 24
     },
     {
       "category": "SET",
-      "accumulated": 25
+      "accumulated": 24
     },
     {
       "category": "SET 3",
-      "accumulated": 25
+      "accumulated": 24
     },
     {
       "category": "SET 4",
-      "accumulated": 25
+      "accumulated": 24
     },
     {
       "category": "SET X 4",
-      "accumulated": 25
+      "accumulated": 24
     },
     {
       "category": "SET X 5",
-      "accumulated": 25
+      "accumulated": 24
     },
     {
       "category": "Transporte",
-      "accumulated": 25
+      "accumulated": 24
     }
   ],
   "navigation": {
     "Ver todos": {
       "url": "https://catalogo.treinta.co/SolomayoristaArabe",
       "buttons": [
+        {
+          "text": "PERFUME",
+          "disabled": false
+        },
         {
           "text": "PERFUME X2",
           "disabled": false
@@ -91,10 +95,6 @@
         },
         {
           "text": "Ver en lista",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
           "disabled": false
         },
         {
@@ -527,10 +527,6 @@
         },
         {
           "text": "Ver en lista",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
           "disabled": false
         },
         {
