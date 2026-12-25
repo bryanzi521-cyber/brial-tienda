@@ -1,62 +1,66 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 24,
+  "found": 23,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-24T21:52:43.794Z",
+  "checkedAt": "2026-12-25T01:23:59.069Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "perfume",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "PERFUME",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "SET",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "SET 3",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "SET 4",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "SET X 4",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "SET X 5",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "Transporte",
-      "accumulated": 24
+      "accumulated": 23
     }
   ],
   "navigation": {
     "Ver todos": {
       "url": "https://catalogo.treinta.co/SolomayoristaArabe",
       "buttons": [
+        {
+          "text": "perfume",
+          "disabled": false
+        },
         {
           "text": "PERFUME",
           "disabled": false
@@ -95,10 +99,6 @@
         },
         {
           "text": "Ver en lista",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
           "disabled": false
         },
         {
@@ -590,10 +590,6 @@
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
           "text": "Gestionar cookies",
           "disabled": false
         }
@@ -608,8 +604,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 975,
-            "height": 1844,
+            "top": 579,
+            "height": 1448,
             "client": 869
           }
         ]
