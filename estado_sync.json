@@ -1,66 +1,62 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 23,
+  "found": 24,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-26T13:03:53.875Z",
+  "checkedAt": "2026-12-26T15:48:27.899Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 23
+      "accumulated": 24
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 23
+      "accumulated": 24
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 23
+      "accumulated": 24
     },
     {
       "category": "perfume",
-      "accumulated": 23
+      "accumulated": 24
     },
     {
       "category": "PERFUME",
-      "accumulated": 23
+      "accumulated": 24
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 23
+      "accumulated": 24
     },
     {
       "category": "SET",
-      "accumulated": 23
+      "accumulated": 24
     },
     {
       "category": "SET 3",
-      "accumulated": 23
+      "accumulated": 24
     },
     {
       "category": "SET 4",
-      "accumulated": 23
+      "accumulated": 24
     },
     {
       "category": "SET X 4",
-      "accumulated": 23
+      "accumulated": 24
     },
     {
       "category": "SET X 5",
-      "accumulated": 23
+      "accumulated": 24
     },
     {
       "category": "Transporte",
-      "accumulated": 23
+      "accumulated": 24
     }
   ],
   "navigation": {
     "Ver todos": {
       "url": "https://catalogo.treinta.co/SolomayoristaArabe",
       "buttons": [
-        {
-          "text": "perfume",
-          "disabled": false
-        },
         {
           "text": "PERFUME",
           "disabled": false
@@ -194,6 +190,10 @@
           "disabled": false
         },
         {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
           "text": "Gestionar cookies",
           "disabled": false
         }
@@ -208,8 +208,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 1343,
-            "height": 2212,
+            "top": 1371,
+            "height": 2240,
             "client": 869
           }
         ]
@@ -590,6 +590,10 @@
           "disabled": false
         },
         {
+          "text": "Agregar al carrito",
+          "disabled": false
+        },
+        {
           "text": "Gestionar cookies",
           "disabled": false
         }
@@ -604,8 +608,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 579,
-            "height": 1448,
+            "top": 975,
+            "height": 1844,
             "client": 869
           }
         ]
