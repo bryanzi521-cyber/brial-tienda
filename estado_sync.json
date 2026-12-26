@@ -2,7 +2,7 @@
   "status": "ERROR_PARCIAL",
   "found": 24,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-26T18:58:47.603Z",
+  "checkedAt": "2026-12-26T21:49:14.047Z",
   "categories": [
     {
       "category": "Ver todos",
@@ -467,7 +467,7 @@
       }
     },
     "PERFUME": {
-      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=52a586dc-096c-5539-96f0-9ed1abff3f12",
+      "url": "https://catalogo.treinta.co/SolomayoristaArabe?category=efd418ea-0ac7-5c7a-8790-33c4a893e7fe",
       "buttons": [
         {
           "text": "Ver carrito",
@@ -530,70 +530,6 @@
           "disabled": false
         },
         {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
-          "disabled": false
-        },
-        {
           "text": "Gestionar cookies",
           "disabled": false
         }
@@ -608,8 +544,8 @@
           {
             "tag": "DIV",
             "classes": "page_content__9lFdo",
-            "top": 975,
-            "height": 1844,
+            "top": 475,
+            "height": 1344,
             "client": 869
           }
         ]
