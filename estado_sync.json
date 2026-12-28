@@ -1,8 +1,8 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 24,
+  "found": 23,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-28T07:46:40.241Z",
+  "checkedAt": "2026-12-28T10:17:39.986Z",
   "categories": [
     {
       "category": "Ver todos",
@@ -14,43 +14,43 @@
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "perfume",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "PERFUME",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "SET",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "SET 3",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "SET 4",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "SET X 4",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "SET X 5",
-      "accumulated": 24
+      "accumulated": 23
     },
     {
       "category": "Transporte",
-      "accumulated": 24
+      "accumulated": 23
     }
   ],
   "navigation": {
