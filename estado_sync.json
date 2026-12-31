@@ -1,8 +1,8 @@
 {
   "status": "ERROR_PARCIAL",
-  "found": 22,
+  "found": 21,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-31T16:00:13.701Z",
+  "checkedAt": "2026-12-31T19:00:55.749Z",
   "categories": [
     {
       "category": "Ver todos",
@@ -22,35 +22,35 @@
     },
     {
       "category": "PERFUME",
-      "accumulated": 22
+      "accumulated": 21
     },
     {
       "category": "PERFUME X2",
-      "accumulated": 22
+      "accumulated": 21
     },
     {
       "category": "SET",
-      "accumulated": 22
+      "accumulated": 21
     },
     {
       "category": "SET 3",
-      "accumulated": 22
+      "accumulated": 21
     },
     {
       "category": "SET 4",
-      "accumulated": 22
+      "accumulated": 21
     },
     {
       "category": "SET X 4",
-      "accumulated": 22
+      "accumulated": 21
     },
     {
       "category": "SET X 5",
-      "accumulated": 22
+      "accumulated": 21
     },
     {
       "category": "Transporte",
-      "accumulated": 22
+      "accumulated": 21
     }
   ],
   "navigation": {
