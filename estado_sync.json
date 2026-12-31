@@ -2,23 +2,23 @@
   "status": "ERROR_PARCIAL",
   "found": 22,
   "expectedAtLeast": 55,
-  "checkedAt": "2026-12-31T13:13:20.405Z",
+  "checkedAt": "2026-12-31T16:00:13.701Z",
   "categories": [
     {
       "category": "Ver todos",
-      "accumulated": 22
+      "accumulated": 21
     },
     {
       "category": "BODY SPRAY",
-      "accumulated": 22
+      "accumulated": 21
     },
     {
       "category": "NICHO & DISEÑADOR",
-      "accumulated": 22
+      "accumulated": 21
     },
     {
       "category": "perfume",
-      "accumulated": 22
+      "accumulated": 21
     },
     {
       "category": "PERFUME",
@@ -57,6 +57,10 @@
     "Ver todos": {
       "url": "https://catalogo.treinta.co/SolomayoristaArabe",
       "buttons": [
+        {
+          "text": "BODY SPRAY",
+          "disabled": false
+        },
         {
           "text": "NICHO & DISEÑADOR",
           "disabled": false
@@ -103,10 +107,6 @@
         },
         {
           "text": "Ver en lista",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
           "disabled": false
         },
         {
@@ -527,10 +527,6 @@
         },
         {
           "text": "Ver en lista",
-          "disabled": false
-        },
-        {
-          "text": "Agregar al carrito",
           "disabled": false
         },
         {
